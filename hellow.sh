@@ -1,2 +1,2 @@
-echo hello testlab1
+echo hello testlab1 changed
 
